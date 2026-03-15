@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ohinstudio.ammoru.in/sitemap.xml
